@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blazemask"
+version = "0.1.0"
+description = "A lightning-fast video object-selection and masking tool."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "Jules"}
+]
+dependencies = [
+    "openvino>=2024.0",
+    "onnxruntime>=1.17.0",
+    "opencv-python-headless>=4.9.0",
+    "numpy>=1.26.0",
+    "PyQt6>=6.6.0",
+    "requests>=2.31.0",
+    "tqdm>=4.66.0",
+    "opencv-contrib-python-headless>=4.9.0"
+]
+
+[project.scripts]
+blazemask = "blazemask.main:main"
+
+[tool.setuptools.packages.find]
+include = ["blazemask*"]
